@@ -1,0 +1,3 @@
+#!/bin/bash -x
+
+git for-each-ref --format='%(committerdate) %09 %(authorname) %09 %(refname)'
